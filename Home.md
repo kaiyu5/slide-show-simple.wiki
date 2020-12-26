@@ -1,7 +1,7 @@
 Welcome to the LocalCast Weather wiki!
 
 Planned Features
-
+<hr>
 Display Current Location weather information for the current day,
 Display forecast information for current location,
 Add city search capability, so users can see weather information from other cities,
